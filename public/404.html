@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Angel Beauty salon — Redirecting</title>
+    <script>
+      // Single-page app fallback for GitHub Pages and static hosts that serve 404.html.
+      // Preserves the requested route in sessionStorage and bounces back to index.html.
+      (function () {
+        var l = window.location;
+        var redirectPath = l.pathname + l.search + l.hash;
+        sessionStorage.setItem('angel_spa_redirect', redirectPath);
+        l.replace(l.protocol + '//' + l.hostname + (l.port ? ':' + l.port : '') + '/');
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
